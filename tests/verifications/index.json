@@ -1,0 +1,15 @@
+{
+  "schema": "verification-index/v1",
+  "project": "Meridian Optics & Star Maps",
+  "updated_at": "2026-12-17T02:17:14.387890Z",
+  "packages": [
+    {
+      "id": "task-002-meridian-optics",
+      "path": "tasks/task-002-meridian-optics",
+      "status": "verified",
+      "revision": 1,
+      "score": 100,
+      "seal": "cdf624eabd21a081dbc45569408f479d11c30765f2f752d90e7465f4a5274b3d"
+    }
+  ]
+}
