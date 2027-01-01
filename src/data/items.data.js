@@ -19,8 +19,8 @@
       "Alt-azimuth",
       "4.2 kg"
     ],
-    "tint": "#d7dde8",
-    "image": "assets/images/items/meridian-70-refractor.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/meridian-70-refractor.jpg",
     "facts": [
       [
         "Aperture",
@@ -77,8 +77,8 @@
       "Handheld",
       "490 g"
     ],
-    "tint": "#d9e1ea",
-    "image": "assets/images/items/pocket-8x30-binocular.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/pocket-8x30-binocular.jpg",
     "facts": [
       [
         "Aperture",
@@ -135,8 +135,8 @@
       "Tabletop Dobsonian",
       "8.5 kg"
     ],
-    "tint": "#d4dbe6",
-    "image": "assets/images/items/tabletop-dob-114.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/tabletop-dob-114.jpg",
     "facts": [
       [
         "Aperture",
@@ -193,8 +193,8 @@
       "Hand-held star wheel",
       "180 g"
     ],
-    "tint": "#dfe5e8",
-    "image": "assets/images/items/planisphere-51n.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/planisphere-51n.jpg",
     "facts": [
       [
         "Aperture",
@@ -251,8 +251,8 @@
       "Brass meridian stand",
       "900 g"
     ],
-    "tint": "#d7d4c2",
-    "image": "assets/images/items/brass-star-globe.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/brass-star-globe.jpg",
     "facts": [
       [
         "Aperture",
@@ -309,8 +309,8 @@
       "1.25 inch barrel",
       "620 g"
     ],
-    "tint": "#d9dfe6",
-    "image": "assets/images/items/eyepiece-trio.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/eyepiece-trio.jpg",
     "facts": [
       [
         "Aperture",
@@ -367,8 +367,8 @@
       "Folding table lantern",
       "180 g"
     ],
-    "tint": "#e0d8cc",
-    "image": "assets/images/items/red-night-lantern.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/red-night-lantern.jpg",
     "facts": [
       [
         "Aperture",
@@ -425,8 +425,8 @@
       "A3 folded sheets",
       "240 g"
     ],
-    "tint": "#e3e1d6",
-    "image": "assets/images/items/moon-atlas-folio.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/moon-atlas-folio.jpg",
     "facts": [
       [
         "Aperture",

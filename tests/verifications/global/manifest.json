@@ -1,26 +1,64 @@
 {
-  "schema": "verification-global-manifest/v2",
-  "status": "verified",
-  "score": 100,
-  "updated_at": "2026-12-17T02:17:14.387890Z",
-  "project": "Meridian Optics & Star Maps",
-  "packages": [
+  "project": "w0029-meridian-optics",
+  "designSystem": "default-monochrome-light",
+  "generatedAt": "2027-01-01T09:24:35.046Z",
+  "screenshots": [
     {
-      "id": "task-002-meridian-optics",
-      "path": "tasks/task-002-meridian-optics",
-      "revision": 1,
-      "score": 100,
-      "evidence": "17/17",
-      "seal": "cdf624eabd21a081dbc45569408f479d11c30765f2f752d90e7465f4a5274b3d"
+      "id": "01",
+      "file": "screenshots/w0029-meridian-optics/01-home-hero-desktop.jpg",
+      "label": "Home Hero (Desktop 1440x900)",
+      "bytes": 113583,
+      "sha256": "52ba3d07b0690884ed1149bf427110b72b16981fa460a7dbdf75e2a8b5d25358"
+    },
+    {
+      "id": "02",
+      "file": "screenshots/w0029-meridian-optics/02-home-full-desktop.jpg",
+      "label": "Home Full Page (Desktop)",
+      "bytes": 556892,
+      "sha256": "d55c0520cadfe036523ba972d8ecd3ca517eadb0e579c4d4bae939d2baa5ce9c"
+    },
+    {
+      "id": "03",
+      "file": "screenshots/w0029-meridian-optics/03-catalog-desktop.jpg",
+      "label": "Catalog (pages/instruments.html)",
+      "bytes": 795493,
+      "sha256": "bec29b3fb2ad9434a218531c5c36dac96b42edc71b857abf4cc071cd000e6360"
+    },
+    {
+      "id": "04",
+      "file": "screenshots/w0029-meridian-optics/05-detail-desktop.jpg",
+      "label": "Item Detail (Meridian 70 Refractor)",
+      "bytes": 376829,
+      "sha256": "7232ec81003da5e3caa3580129edb5f7f2e42b157f94c7402fdef280b2537a4c"
+    },
+    {
+      "id": "05",
+      "file": "screenshots/w0029-meridian-optics/06-journal-desktop.jpg",
+      "label": "Journal Index (pages/journal.html)",
+      "bytes": 311561,
+      "sha256": "498277f6e01f490b802505bf50174371a05c92274d74a6378581f0d599ba465d"
+    },
+    {
+      "id": "06",
+      "file": "screenshots/w0029-meridian-optics/07-article-desktop.jpg",
+      "label": "Journal Article (pages/journal/dark-adaptation-hour.html)",
+      "bytes": 335238,
+      "sha256": "84227b98e6b69b433ff59e8eeadafabba8f1d235cee65a5bb7863926c725dfed"
+    },
+    {
+      "id": "07",
+      "file": "screenshots/w0029-meridian-optics/08-home-hero-mobile.jpg",
+      "label": "Home Hero (Mobile 390x844)",
+      "bytes": 51564,
+      "sha256": "0f02258fe9d60f424937becf8bdef79abc66a15639338f7419a3fd94265929dd"
+    },
+    {
+      "id": "08",
+      "file": "screenshots/w0029-meridian-optics/09-home-full-mobile.jpg",
+      "label": "Home Full Page (Mobile)",
+      "bytes": 409245,
+      "sha256": "9a1f2b7a91d24d37ec03f006a4046f2778e78ad560926269b0958f6f471a99ac"
     }
   ],
-  "totals": {
-    "sealed_packages": 1,
-    "packages_at_100": 1,
-    "evidence_passed": 17,
-    "tests_passed": 10,
-    "tests_total": 10,
-    "accessibility_violations": 0
-  },
-  "seal": "a45821138cf976e2df25fdb914f1596686324c4c4b5ca3dd25fe61bfdf848218"
+  "browserErrors": []
 }

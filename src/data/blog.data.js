@@ -15,7 +15,7 @@
       "Use a red torch for star maps and keep your brightest light off. The sky is not dimmer than it was; you are simply seeing more of it."
     ],
     "related": "planisphere-51n",
-    "image": "assets/images/items/planisphere-51n.png"
+    "image": "assets/images/items/planisphere-51n.jpg"
   },
   {
     "slug": "collimating-a-newtonian",
@@ -30,7 +30,7 @@
       "Do this in daylight or with a bright lamp, never with a hot bulb near the optics, and check again after the telescope cools."
     ],
     "related": "tabletop-dob-114",
-    "image": "assets/images/items/tabletop-dob-114.png"
+    "image": "assets/images/items/tabletop-dob-114.jpg"
   },
   {
     "slug": "reading-a-star-map",
@@ -45,7 +45,7 @@
       "Then find the next star by distance and angle, not by name. After a few nights the shapes stay with you."
     ],
     "related": "pocket-8x30-binocular",
-    "image": "assets/images/items/pocket-8x30-binocular.png"
+    "image": "assets/images/items/pocket-8x30-binocular.jpg"
   },
   {
     "slug": "why-we-print-our-own-maps",
@@ -60,7 +60,7 @@
       "The card we use is thick enough to turn smoothly against the rivet without bending, and the two sides stay aligned at every hour."
     ],
     "related": "brass-star-globe",
-    "image": "assets/images/items/brass-star-globe.png"
+    "image": "assets/images/items/brass-star-globe.jpg"
   }
 ];
 })(window.MeridianOpticsApp = window.MeridianOpticsApp || {});
